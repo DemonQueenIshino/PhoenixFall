@@ -21,7 +21,7 @@
 - **`PhoenixFall-ProRes` (`SMPTE RDD 36:2022` / `RDD 44:2022`):** End-to-end GPU accelerated encoding across all profiles (`422 Proxy` through `4444 XQ`) with `.mov` and `.mxf` containers.
 
 ### Future Additions
-- **`PhoenixFall-AV1`:** Hybrid GPU-assisted acceleration to bring faster high-quality `AV1` encoding (including `4:2:2` and `4:4:4` profiles) to systems without dedicated hardware encoders.
+- **`PhoenixFall-AV1`:** GPU acceleration to bring faster high-quality `AV1` encoding (including `4:2:2` and `4:4:4` profiles) to systems without dedicated hardware AV1 support (pre RTX40 Nvidia, pre RDNA3 AMD, pre ARC a series Intel).
 - **Additional Codecs:** Potential expansion to other production or distribution formats over time.
 
 ## License & Notices
