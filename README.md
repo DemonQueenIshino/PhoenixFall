@@ -26,5 +26,5 @@
 
 ## License & Notices
 
-- **License:** `TBD`
+- **License:** Licensed under the [`BSD-3-Clause`](./LICENSE) license.
 - **Trademarks:** PhoenixFall will be an independent implementation of published specifications (`SMPTE RDD 36:2022`, `SMPTE RDD 44:2022`, and others). *Apple* and *ProRes* are registered trademarks of Apple Inc. PhoenixFall is not affiliated with or endorsed by Apple Inc. or any GPU vendor.
